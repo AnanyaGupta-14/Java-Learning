@@ -37,22 +37,22 @@ Whether you're a beginner or revising Java and DSA, you can follow this reposito
 * [x] Loops
 * [x] Pattern Printing
 * [x] Functions / Methods
-* [ ] Time & Space Complexity
+* [x] Time & Space Complexity
 
 ---
 
 ## 📦 Arrays
 
-* [ ] Array Basics
-* [ ] Array Input & Output
-* [ ] Traversing Arrays
-* [ ] Maximum & Minimum Element
-* [ ] Linear Search
-* [ ] Reverse Array
-* [ ] Rotate Array
-* [ ] Prefix Sum
-* [ ] Two Pointer Technique
-* [ ] Sliding Window
+* [x] Array Basics
+* [x] Array Input & Output
+* [x] Traversing Arrays
+* [x] Maximum & Minimum Element
+* [x] Linear Search
+* [x] Reverse Array
+* [x] Rotate Array
+* [x] Prefix Sum
+* [x] Two Pointer Technique
+* [x] Sliding Window
 
 ---
 
@@ -69,9 +69,9 @@ Whether you're a beginner or revising Java and DSA, you can follow this reposito
 
 ## 🔃 Sorting
 
-* [ ] Bubble Sort
-* [ ] Selection Sort
-* [ ] Insertion Sort
+* [x] Bubble Sort
+* [x] Selection Sort
+* [x] Insertion Sort
 * [ ] Merge Sort
 * [ ] Quick Sort
 
@@ -247,7 +247,7 @@ Java-DSA/
 | Loops                  | ✅ Completed   |
 | Pattern Printing       | ✅ Completed   |
 | Methods                | ✅ Completed   |
-| Arrays                 | ⏳ In Progress |
+| Arrays                 | ✅ Completed   |
 | Searching              | ⏳ Pending     |
 | Sorting                | ⏳ Pending     |
 | Strings                | ⏳ Pending     |
