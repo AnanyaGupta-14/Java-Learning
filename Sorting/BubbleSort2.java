@@ -1,5 +1,5 @@
 package Sorting;
-
+//Apply bubble sort in reverse order
 public class BubbleSort2 {
     public static void main(String[] args) {
         int[] arr={-5, -2, 6, 7, 2, 0, 7, 2};
