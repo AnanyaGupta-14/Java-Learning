@@ -72,8 +72,8 @@ Whether you're a beginner or revising Java and DSA, you can follow this reposito
 * [x] Bubble Sort
 * [x] Selection Sort
 * [x] Insertion Sort
-* [ ] Merge Sort
-* [ ] Quick Sort
+* [x] Merge Sort
+* [x] Quick Sort
 
 ---
 
